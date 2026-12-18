@@ -31,7 +31,7 @@ function database() {
     request.onupgradeneeded = () => request.result.createObjectStore('profiles');
     request.onsuccess = () => resolve(request.result);
     request.onerror = () => reject(new StorageError('No se pudo abrir el historial. Habilita el almacenamiento del navegador.'));
-    request.onblocked = () => reject(new StorageError('Cierra otras pestañas de CEAN para abrir el historial.'));
+    request.onblocked = () => reject(new StorageError('Cierra otras pestañas de Simulador Derecho para abrir el historial.'));
   });
   return databasePromise;
 }
@@ -71,7 +71,7 @@ const syncedIds = new Map(), lastSync = new Map();
 function cloudStatus(userId, state, message) {
   const status = { userId, state, message };
   cloudStates.set(userId, status);
-  dispatchEvent(new CustomEvent('cean-cloud-status', { detail: status }));
+  dispatchEvent(new CustomEvent('simulador-derecho-cloud-status', { detail: status }));
 }
 export function getCloudStatus(userId) {
   return cloudStates.get(userId) || { userId, state: 'pending', message: 'Comprobando respaldo de resultados…' };

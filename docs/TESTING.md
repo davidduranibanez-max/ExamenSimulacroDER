@@ -198,12 +198,12 @@ o repetir el recorrido manual descrito debajo.
 9. Entrar con un segundo perfil; comprobar historial separado.
 10. Repetir a 390 y 320 px, incluida apertura del mapa móvil y preguntas largas.
 
-Para GitHub Pages, servir la carpeta padre y abrir `/CEAN/` antes de publicar.
+Para GitHub Pages, servir el proyecto bajo `/ExamenSimulacroDER/` antes de publicar.
 Verificar módulos, CSS, favicon y JSON bajo ese prefijo. Confirmar que el sitio no
 requiere recursos con rutas absolutas ni una API de backend.
 
 La prueba final confirmó acceso y descarga de las 100 preguntas bajo
-`http://localhost:4180/CEAN/`; CSS, módulos y JSON se resolvieron correctamente.
+un subdirectorio de `http://localhost:4180/`; CSS, módulos y JSON se resolvieron correctamente.
 
 ## Límites de esta verificación
 
@@ -224,7 +224,7 @@ Prueba Edge/Playwright, con reloj simulado y contextos desechables: acceso sin
 registro, 60 minutos, tiempos y cambios, reanudación/recarga, dos pestañas,
 finalización manual y automática, vencimiento fuera del examen y archivado al
 volver, historial antiguo, gráficos, ayudas con mouse/teclado/toque, aislamiento
-de David/Soledad y responsive 1440/390/320 px. Repetida bajo `/CEAN/` para comprobar
+de David/Soledad y responsive 1440/390/320 px. Repetida bajo un subdirectorio para comprobar
 las rutas relativas. Se simuló una pestaña oculta para excluir su tiempo de lectura
 y un fallo de guardado al vencer: respuestas bloqueadas, reintento exitoso e
 historial sin duplicados. No se tocaron datos del navegador personal del usuario.

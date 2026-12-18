@@ -1,21 +1,11 @@
-# Interfaz compacta y marca CEAN
+# Interfaz compacta y marca Simulador Derecho
 
 Actualizado el 7 de octubre de 2026. Sin build ni nuevas dependencias: conserva
 GitHub Pages, rutas relativas, fuentes normales y fondo de Conway.
 
 ## Marca
 
-Título visible y de la pestaña: **Simulador de Examen**.
-`assets/cean-logo-silhouette.png` se obtuvo editando la fotografía del docente
-con la herramienta integrada **imagegen**; el original en Downloads permanece intacto.
-El árbol y las letras CEAN se conservan con fondo transparente. El encabezado usa
-el canal alfa como máscara CSS; `background: var(--green)` garantiza exactamente
-el verde de la interfaz (`#bcf76a`), incluso al cambiar el tema.
-
-Prompt final de limpieza: «Conservar el árbol y las letras CEAN de la imagen;
-convertirlos en formas planas verdes #bcf76a, fondo transparente, bordes limpios,
-sin sombras, texturas, degradados ni fondo amarillo». Se usó la imagen original
-como objetivo de edición y una segunda edición para limpiar la silueta.
+El encabezado, la portada, la pestaña y el pie muestran **Simulador Derecho**.
 
 ## Espacio y navegación
 

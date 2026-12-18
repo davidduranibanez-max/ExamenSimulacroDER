@@ -4,7 +4,7 @@
 
 index.html carga CSS y app.js como módulos ES. Vistas en un único documento, sin
 rutas de SPA que requieran reescritura. JS y exportaciones resuelven rutas relativas
-al módulo; funcionan bajo /ExamenSimulacroDER/. npm start sirve solo CEAN, bloquea
+al módulo; funcionan bajo /ExamenSimulacroDER/. npm start sirve solo Simulador Derecho, bloquea
 traversal/archivos ocultos y usa MIME JS/JSON. .nojekyll mantiene Pages estático.
 No npm install/build para usar el frontend; requiere Internet y Supabase configurado.
 

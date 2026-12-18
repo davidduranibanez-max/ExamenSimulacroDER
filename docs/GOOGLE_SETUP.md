@@ -117,13 +117,13 @@ un examen. No hay expulsión inmediata de un examen ya abierto.
 1. `npm start` y abrir **http://localhost:4173/**.
 2. Pulsar **Entrar con Google** con el correo del docente ya autorizado.
 3. Comprobar que aparece Comenzar. Recargar: se vuelve a pedir entrar con Google.
-   Google puede recordar su propia sesión; CEAN siempre comprueba el permiso remoto.
+   Google puede recordar su propia sesión; el simulador siempre comprueba el permiso remoto.
 4. Probar otro correo fuera de la lista: debe rechazar el acceso.
 5. Hacer commit y push desde VS Code y esperar la publicación de GitHub Pages.
 6. Repetir ambas comprobaciones en la dirección publicada.
 
 El alumno entra a Google en la página de Google, nunca escribe su contraseña
-personal en CEAN. Después de verificar su cuenta, Supabase revisa la autorización.
+personal en el simulador. Después de verificar su cuenta, Supabase revisa la autorización.
 Compartir el enlace no concede acceso normal. Prestar la cuenta o una sesión sigue
 siendo posible. Las preguntas estáticas siguen públicas; este cambio implementa
 Google y la lista de acceso, no migra el banco a una base privada.

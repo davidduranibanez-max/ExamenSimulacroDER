@@ -7,8 +7,8 @@ todos los archivos y commits, y se renombraron los remotos:
 
 | Remoto | URL | Uso |
 |---|---|---|
-| `origin` | `https://github.com/davidduranibanez-max/CEAN.git` | Repositorio de David; destino de main |
-| `fork-exsecutor` | `https://github.com/exsecutor000-ship-it/CEAN.git` | Referencia al fork anterior |
+| `origin` | `https://github.com/davidduranibanez-max/ExamenSimulacroDER.git` | Repositorio de David; destino de main |
+| `fork-exsecutor` | `Ver referencia local con `git remote get-url fork-exsecutor`` | Referencia al fork anterior |
 
 Antes, el original se llamaba `upstream`. Ahora `main` sigue `origin/main`.
 El commit `bcd1215` se conserva. Se consultó el repositorio original: estaba un
@@ -44,7 +44,7 @@ El inicio de sesión sigue siendo necesario y lo realiza el usuario en el navega
 1. En VS Code, cambiar la sesión GitHub de Exsecutor a la de David desde Cuentas.
 2. En el navegador que abra la autenticación, comprobar que está conectada la cuenta
    **davidduranibanez-max**. Elegir esa cuenta si el gestor ofrece varias.
-3. Abrir la carpeta raíz CEAN y ejecutar:
+3. Abrir la carpeta raíz del repositorio y ejecutar:
 
 ```sh
 git remote -v

@@ -1,4 +1,4 @@
-# CEAN
+# Simulador Derecho
 Sistema y simulador de examen para practicar el ingreso a Derecho.
 
 Frontend público en GitHub Pages; Google, banco privado, progreso y resultados en
@@ -6,7 +6,7 @@ Supabase. La edición de filosofía/ética del **12/10/2026** está aplicada loc
 requiere ejecutar sus actualizaciones privadas en Supabase. Fuentes, revisión y
 procedimiento en [BOOK_REVIEW.md](docs/BOOK_REVIEW.md). La preparación inicial del
 backend se documenta en [PRIVATE_BANK.md](docs/PRIVATE_BANK.md).
-No se hizo commit ni push desde esta sesión. El banco antiguo todavía está en Git.
+La versión antigua del banco todavía está en el historial de Git.
 
 Para retomar desarrollo: [CONTEXT.md](docs/CONTEXT.md) y [AGENTS.md](AGENTS.md).
 

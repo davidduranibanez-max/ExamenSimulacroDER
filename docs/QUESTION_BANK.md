@@ -107,7 +107,7 @@ El PDF y pypdf no son necesarios para ejecutar la página.
 
 ## Importar y actualizar en Supabase
 
-Ver PRIVATE_BANK.md. npm run prepare:bank genera el CSV inicial fuera de CEAN.
+Ver PRIVATE_BANK.md. npm run prepare:bank genera el CSV inicial fuera del repositorio.
 Para actualizar un ID, generar su archivo SQL con los tres argumentos (ruta de
 banco, salida privada, ID) y ejecutar el UPSERT en SQL Editor. No importar el
 CSV completo sobre una tabla ya poblada. Cambiar JSON local no cambia Supabase

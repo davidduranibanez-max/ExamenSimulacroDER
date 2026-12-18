@@ -23,4 +23,4 @@ const server = http.createServer(async (req, res) => {
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); res.end('Archivo no encontrado');
   }
 });
-server.listen(port, '127.0.0.1', () => console.log(`CEAN listo en http://localhost:${port}\nCtrl+C para detener.`));
+server.listen(port, '127.0.0.1', () => console.log(`Simulador Derecho listo en http://localhost:${port}\nCtrl+C para detener.`));

@@ -12,7 +12,7 @@ Google, su lista de autorización y la dirección de GitHub Pages se conservan.
    google-access.sql y exam-history.sql, ya ejecutados por el docente. Es seguro
    volver a ejecutar private-bank.sql: no borra banco ni resultados existentes.
 2. Table Editor → tabla cean_question_bank → Insert / Import data from CSV.
-   Seleccionar ../banco-privado/importacion/cean_question_bank_SUPABASE.csv (fuera de CEAN).
+   Seleccionar ../banco-privado/importacion/banco-derecho-supabase.csv, generado con `npm run prepare:bank`.
    Tiene las columnas id, payload y active. Usar importación en una tabla vacía;
    una segunda importación de los mismos IDs produce duplicados de clave primaria.
 3. En SQL Editor ejecutar: SELECT count(*) FROM public.cean_question_bank WHERE active;
@@ -105,7 +105,7 @@ su snapshot y no cambian de nota por una edición posterior. Para retirar una
 pregunta usar active=false en el dashboard, sin borrar los intentos.
 
 npm run prepare:bank acepta rutas privadas distintas; rechaza banco o salida
-dentro de CEAN y solo publica cantidades en assets/bank-info.json. El frontend
+dentro del repositorio y solo publica cantidades en assets/bank-info.json. El frontend
 puede clonarse y ejecutarse sin disponer del banco local. La generación Python
 original se conserva en ../banco-privado/herramientas, fuera del repo público.
 
@@ -135,5 +135,5 @@ CSV completo comprobado por un lector CSV independiente y comparación de cada J
 No equivale a una prueba de carga de 100 alumnos ni a confirmar la activación real.
 
 Si aparece DATA INCOMPATIBLE y columnas _1/_2, retirar el archivo seleccionado
-y cargar cean_question_bank_SUPABASE.csv directamente. La vista previa correcta
+y cargar banco-derecho-supabase.csv directamente. La vista previa correcta
 contiene 2018filas y solamente id/payload/active. No guardar el CSV desde Excel.

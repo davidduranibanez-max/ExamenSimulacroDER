@@ -32,7 +32,7 @@ Client Secret de Google se guarda únicamente en Supabase, nunca en la página.
   su propia sesión. La renovación automática mantiene la sesión de la pestaña.
 - `google-access.sql` crea la lista privada con RLS y privilegios restringidos,
   el hook Before User Created y la RPC. Solo administra el docente mediante
-  Dashboard/SQL; no existe formulario de registro público ni contraseña en CEAN.
+  Dashboard/SQL; no existe formulario de registro público ni contraseña en el simulador.
   El hook solo permite nuevas cuentas Google cuyo correo esté activo en la lista.
   Hay que habilitarlo manualmente antes de activar altas OAuth.
 - La RPC exige un JWT OAuth, un usuario confirmado, identidad Google con correo

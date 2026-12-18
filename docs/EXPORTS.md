@@ -6,7 +6,7 @@ simulacro finalizado. Solo exportan el perfil que está autenticado.
 
 ## Paquete JSON
 
-`assets/js/performance-export.js` construye el paquete `cean-performance`, versión 2:
+`assets/js/performance-export.js` construye el paquete `simulador-derecho-performance`, versión 2:
 
 - `generatedAt`: fecha de la descarga, epoch UTC en milisegundos.
 - `user`: nombre y correo, sin tokens ni contraseñas.

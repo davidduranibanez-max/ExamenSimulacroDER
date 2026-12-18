@@ -6,7 +6,7 @@ export function performancePackage(user, profile, now = Date.now(), backupState 
   const history = structuredClone(profile.history).sort((a,b) => a.completedAt - b.completedAt || a.id.localeCompare(b.id));
   const stats = getStatistics(history);
   return {
-    format: 'cean-performance', version: 2, generatedAt: now,
+    format: 'simulador-derecho-performance', version: 2, generatedAt: now,
     user: { name: user.name, email: user.username },
     backup: { state: backupState, scope: 'completed-attempts' },
     profile: { active: profile.active ? structuredClone(profile.active) : null, history, ...(profile.recoveryCopies?.length ? { recoveryCopies: structuredClone(profile.recoveryCopies) } : {}) },
@@ -94,7 +94,7 @@ export async function performanceWorkbook(data) {
     sheet['!autofilter'] = { ref: sheet['!ref'] };
     XLSX.utils.book_append_sheet(workbook,sheet,table.name);
   }
-  workbook.Props = { Title:'Rendimiento CEAN', Subject:'Historial de simulacros de Derecho', Author:'CEAN', CreatedDate:new Date(data.generatedAt) };
+  workbook.Props = { Title:'Rendimiento | Simulador Derecho', Subject:'Historial de simulacros de Derecho', Author:'Simulador Derecho', CreatedDate:new Date(data.generatedAt) };
   return { XLSX, workbook };
 }
 

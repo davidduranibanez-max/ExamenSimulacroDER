@@ -1,4 +1,4 @@
-# CEAN — instrucciones para retomar el proyecto
+# Simulador Derecho — instrucciones para retomar el proyecto
 
 ## Lectura mínima
 
@@ -13,7 +13,7 @@
 6. Consultar `docs/EXPORTS.md` para paquete JSON, Excel y biblioteca local (no editar vendor).
 7. Consultar `docs/SUPABASE.md` para Google OAuth y lista de correos autorizados en Supabase;
    leer `docs/CLOUD_HISTORY.md` para resultados y `docs/PRIVATE_BANK.md` para banco/progreso privados.
-8. Consultar `docs/INTERFACE.md` para logo, navegación fija y diseño compacto;
+8. Consultar `docs/INTERFACE.md` para marca, navegación fija y diseño compacto;
    la regresión local de la serie temporal se documenta en `docs/ANALYTICS.md`.
 
 No leer el banco completo ni el PDF para cambios de interfaz. Buscar un ID con `rg`
@@ -23,7 +23,7 @@ y abrir únicamente sus JSON. `../banco-privado/data/manifest.json` permite loca
 
 - Página estática compatible con GitHub Pages, rutas relativas y ejecución local.
 - El usuario hará la publicación. No hacer push ni desplegar sin una nueva solicitud.
-- Usar la carpeta de este clon de CEAN; preservar originales del usuario.
+- Usar la carpeta de este clon; preservar originales del usuario.
 - Estética 2D pixelada, **fuentes normales** y Juego de la Vida corriendo detrás.
 - Exámenes de **100 preguntas distintas** sorteadas del banco completo.
 - **100 distractores propios por pregunta**: sin catálogo compartido ni referencias
@@ -31,7 +31,7 @@ y abrir únicamente sus JSON. `../banco-privado/data/manifest.json` permite loca
 - Dificultad objetivo alta. Los incisos actuales son **borradores generados**; el usuario
   es el docente y se reservó la revisión. No afirmar que están pedagógicamente validados.
 - Acceso Google/lista privada; banco, plazo, corrección y progreso nuevos en Supabase. Copia local por UUID.
-- Sin alta pública en CEAN; altas Google restringidas por hook a la lista privada. No aceptar claves locales.
+- Sin alta pública en el simulador; altas Google restringidas por hook a la lista privada. No aceptar claves locales.
 - Guardado automático, reanudación e historial; conservar registros antiguos sin vincularlos automáticamente.
 - Sin registro público. Mis estadísticas usa únicamente el historial del perfil.
 - Plazo persistente de 60 minutos; no se reinicia ni pausa al salir o recargar.

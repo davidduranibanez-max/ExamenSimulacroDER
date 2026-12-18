@@ -14,7 +14,7 @@ function fixture() {
 test('el paquete conserva eventos, estadísticas, versión y copia independiente sin credenciales',()=>{
   const profile=fixture(),before=structuredClone(profile);
   const pack=performancePackage({name:'Alumno',username:'alumno@example.com',access_token:'secret',password:'secret'},profile,1790000100000,'synced');
-  assert.equal(pack.format,'cean-performance');assert.equal(pack.version,2);
+  assert.equal(pack.format,'simulador-derecho-performance');assert.equal(pack.version,2);
   assert.equal(pack.statistics.scores.mean,1);
   assert.deepEqual(pack.profile,profile);assert.deepEqual(profile,before);
   assert.equal(JSON.stringify(pack).includes('secret'),false);

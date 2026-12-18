@@ -25,7 +25,7 @@ export async function completeGoogleSignIn() {
   if (!code && !oauthError) return null;
   for (const key of ['code', 'error', 'error_code', 'error_description']) url.searchParams.delete(key);
   history.replaceState(null, '', url.pathname + url.search + url.hash);
-  if (oauthError) { clearVerifiers(); throw new Error('El acceso con Google fue cancelado o tu correo no está autorizado. Inténtalo otra vez o consulta con CEAN.'); }
+  if (oauthError) { clearVerifiers(); throw new Error('El acceso con Google fue cancelado o tu correo no está autorizado. Inténtalo otra vez o consulta con el docente.'); }
   try { return await service.completeGoogleSignIn(code); }
   finally { clearVerifiers(); }
 }

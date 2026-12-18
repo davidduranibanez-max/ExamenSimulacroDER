@@ -5,10 +5,10 @@ const { manifest, questions } = await readBank(process.argv[2]);
 const output = outsideSite(process.argv[3] || path.resolve(siteRoot, '../banco-privado/importacion'));
 await mkdir(output, { recursive: true });
 const quote = value => '"' + value.replaceAll('"', '""') + '"';
-const filename = 'cean_question_bank_SUPABASE.csv';
+const filename = 'banco-derecho-supabase.csv';
 const csv = 'id,payload,active\r\n' + questions.map(q => [quote(q.id), quote(JSON.stringify(q)), 'true'].join(',')).join('\r\n');
 await writeFile(path.join(output, filename), csv, 'utf8');
-const info = { version: manifest.version, total: manifest.total, source: manifest.source, areas: manifest.areas };
+const info = { version: manifest.version, total: manifest.total, source: 'Banco original de preguntas de Derecho', areas: manifest.areas };
 await writeFile(path.join(siteRoot, 'assets/bank-info.json'), JSON.stringify(info, null, 2) + '\n', 'utf8');
 const id = process.argv[4];
 if (id) {

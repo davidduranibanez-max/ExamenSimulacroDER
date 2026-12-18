@@ -6,7 +6,7 @@ export const siteRoot = fileURLToPath(new URL('../', import.meta.url));
 export const defaultBank = path.resolve(siteRoot, '../banco-privado/data');
 export function outsideSite(directory) {
   const target = path.resolve(directory), relative = path.relative(siteRoot, target);
-  if (!relative || (!relative.startsWith('..' + path.sep) && relative !== '..' && !path.isAbsolute(relative))) throw new Error('El banco y sus exportaciones deben quedar fuera de la carpeta pública CEAN.');
+  if (!relative || (!relative.startsWith('..' + path.sep) && relative !== '..' && !path.isAbsolute(relative))) throw new Error('El banco y sus exportaciones deben quedar fuera de la carpeta pública del simulador.');
   return target;
 }
 export async function readBank(directory = defaultBank) {

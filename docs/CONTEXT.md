@@ -1,6 +1,14 @@
 # Contexto breve para continuar
 
-Última actualización: **12 de octubre de 2026**, hora de Bolivia.
+Última actualización: **18 de diciembre de 2026**, hora de Bolivia.
+
+## Cambio de identidad (18/12/2026, 02:36–02:40 BOT)
+
+- Simulador Derecho identifica la portada, pestaña, cabecera, pie, descargas y documentación. Se retiraron la imagen y el lema de la marca anterior.
+- El catálogo público conserva los totales y una descripción genérica del origen. El generador usa esa misma descripción al actualizar los metadatos públicos y renombra el CSV privado de salida. El banco y sus originales permanecen en la carpeta privada.
+- Se retiraron del árbol público el archivo de cuentas locales obsoleto, que no tenía consumidores, y un archivo generado de Python con referencias a rutas antiguas.
+- Se conservaron los nombres de las funciones y tablas de Supabase y las claves de almacenamiento existentes para preservar Google, el progreso y el historial. La publicación utiliza la ruta vigente `/ExamenSimulacroDER/` y un commit normal sobre `main`.
+- Validación local: 37 pruebas Node, integridad de 2018 preguntas, diff limpio y respuestas HTTP de la portada, sus recursos y las rutas retiradas. Edge aislado con PostgreSQL temporal verificó acceso autorizado y rechazado, 100 preguntas, móvil de 320 px, reanudación desde otro contexto, corrección, estadísticas, descarga JSON/Excel y el prefijo de Pages. Edge se ejecutó fuera del sandbox después de que el proceso no pudo iniciarse dentro. Supabase de producción quedó fuera de la prueba.
 
 ## Estado vigente
 
@@ -22,14 +30,13 @@ Leer CONSTITUTION_REVIEW.md y el LEEME privado; no importar CSV ni publicar esos
 Examen sin Marcar para revisar ni aviso bajo el reloj; Borrar respuesta pasa a la
 fila de navegación. marked se conserva en datos antiguos por compatibilidad.
 
-**Interfaz actual (7/10/2026):** «Simulador de Examen», silueta del logo CEAN con
-verde del tema, cabecera fija de menor altura y tarjetas/examen compactos.
+**Interfaz actual:** «Simulador Derecho», cabecera fija de menor altura y tarjetas/examen compactos.
 Serie temporal con puntos por fecha y tendencia local LOESS, calculada desde el
 historial sin modificar notas ni almacenamiento. Leer INTERFACE.md y ANALYTICS.md.
 El docente dijo que aparentemente resolvió el acceso del nuevo correo; pendiente
 su explicación, sin cambios en Auth/lista/permisos remotos en esta actualización.
 
-CEAN / ExamenSimulacroDER es HTML/CSS/JS estático servido por GitHub Pages.
+Simulador Derecho es HTML/CSS/JS estático servido por GitHub Pages.
 El usuario confirmó Google OAuth con Supabase y ejecutó exam-history.sql.
 Último commit local observado: 0798f76 (Act backend completo). El docente hace
 su propio commit/push. El asistente no publicó ni cambió la historia Git.
@@ -56,11 +63,9 @@ publicable en assets/js/supabase-config.js; SDK 2.117.2 con cliente compartido.
 
 ## GitHub y trabajo
 
-- Repo local CEAN; origin antiguo https://github.com/davidduranibanez-max/CEAN.git
-  redirige al repo renombrado. No modificar remotos automáticamente.
+- Repositorio principal en https://github.com/davidduranibanez-max/ExamenSimulacroDER.
 - Web: https://davidduranibanez-max.github.io/ExamenSimulacroDER/.
 - main sigue origin/main; consultar estado antes de subir.
-- fork-exsecutor conserva referencia https://github.com/exsecutor000-ship-it/CEAN.git.
 - Autor local David Durán Ibáñez, davidduranibanez@gmail.com. Cuentas/remotos: GITHUB.md.
 - Node >=20, cero npm install/build. npm start → localhost:4173. Rutas relativas.
 
@@ -82,7 +87,7 @@ publicable en assets/js/supabase-config.js; SDK 2.117.2 con cliente compartido.
 ## Ubicación de los datos
 
 JSON originales intactos: ../banco-privado/data/manifest.json y archivos por materia.
-CSV inicial: ../banco-privado/importacion/cean_question_bank_SUPABASE.csv. Generadores Python:
+CSV inicial: ../banco-privado/importacion/banco-derecho-supabase.csv. Generadores Python:
 ../banco-privado/herramientas. Estos archivos están fuera de la raíz servida/repo.
 Frontend solo assets/bank-info.json con total y materias. npm run check controla
 el árbol público y, si está disponible, la integridad del banco privado.
@@ -116,7 +121,7 @@ No se hizo prueba de carga de 100 conexiones. Fuente de 195 páginas intacta en 
 
 La captura del docente mostró DATA INCOMPATIBLE, columnas vacías _1… y 2019filas.
 El CSV seleccionado tenía encabezados extra; se conservó intacto. Se generó
-cean_question_bank_SUPABASE.csv desde los JSON originales, sin fila vacía final.
+banco-derecho-supabase.csv desde los JSON originales, sin fila vacía final.
 PapaParse confirmó 2018filas, tres columnas y cero errores; Python verificó
 igualdad completa con originales. Cargar directamente, sin guardar desde Excel.
 

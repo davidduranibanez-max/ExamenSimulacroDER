@@ -1,9 +1,9 @@
-const DENIED = 'Este correo no tiene acceso autorizado. Usa la cuenta habilitada por CEAN.';
+const DENIED = 'Este correo no tiene acceso autorizado. Usa la cuenta que autorizó el docente.';
 const CONNECTION = 'No se pudo verificar el acceso. Comprueba tu conexión e inténtalo otra vez.';
 
 function message(error) {
   if (error?.status === 429) return 'Demasiados intentos. Espera un momento antes de volver a entrar.';
-  if (error?.code === 'PGRST202' || error?.code === '42883') return 'CEAN todavía no ha terminado de configurar el acceso. Contacta con el docente.';
+  if (error?.code === 'PGRST202' || error?.code === '42883') return 'Aún falta configurar el acceso a Simulador Derecho. Contacta con el docente.';
   if ([400, 401, 403].includes(error?.status)) return 'No se pudo completar el acceso con Google. Inténtalo otra vez con tu cuenta autorizada.';
   return CONNECTION;
 }

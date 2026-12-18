@@ -43,7 +43,7 @@ sólo cuatro distractores seleccionados en Supabase, con A–E mezclados. Los sn
 anteriores permanecen; no se recalifican.
 
 Todo el material con preguntas/claves, justificaciones, originales, PDF y SQL de
-datos queda fuera del repo CEAN. El commit/push sólo publica frontend y documentación.
+datos queda fuera del repositorio. El commit/push sólo publica frontend y documentación.
 
 ## Interfaz
 
